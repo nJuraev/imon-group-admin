@@ -1,0 +1,63 @@
+export default [
+  {
+    title: 'Главная',
+    icon: { icon: 'tabler-smart-home' },
+    to: 'dashboards-crm',
+  },
+  {
+    title: 'Проекты',
+    icon: { icon: 'tabler-folder' },
+    to: 'apps-projects',
+    action: 'view',
+    subject: 'Projects',
+  },
+  {
+    title: 'Заявки',
+    icon: { icon: 'tabler-file-text' },
+    to: 'apps-applications',
+    action: 'view',
+    subject: 'Applications',
+  },
+  {
+    title: 'Новости',
+    icon: { icon: 'tabler-news' },
+    to: 'apps-news',
+    action: 'view',
+    subject: 'News',
+  },
+  {
+    title: 'Офис продаж',
+    icon: { icon: 'tabler-building-store' },
+    to: 'sales-offices-list',
+    action: 'view',
+    subject: 'Sales_offices',
+  },
+  {
+    title: 'Подключения 1С',
+    icon: { icon: 'tabler-database' },
+    to: 'onec-connections-list',
+    action: 'view',
+    subject: 'Onec_connections',
+  },
+  {
+    title: 'Справочники',
+    icon: { icon: 'tabler-book' },
+    to: 'apps-directories',
+    action: 'view',
+    subject: 'Directories',
+  },
+  {
+    title: 'Роли и доступы',
+    icon: { icon: 'tabler-lock' },
+    to: 'roles-management',
+    action: 'view',
+    subject: 'Roles',
+  },
+  {
+    title: 'Пользователи',
+    icon: { icon: 'tabler-users' },
+    to: 'apps-user-list',
+    action: 'view',
+    subject: 'Users',
+  },
+]

@@ -1,0 +1,1289 @@
+{
+    "id": "000000001",
+    "name": "Panorama",
+    "title": "Panorama",
+    "block": "H",
+    "float_count": 20,
+    "magazine_count": 3,
+    "sold": 0,
+    "reserved": 0,
+    "free": 0,
+    "places": {
+        "title": [
+            {
+                "title": "Этаж",
+                "rooms_count": 0,
+                "square": 0
+            },
+            {
+                "title": "1ком. 56,1м2",
+                "rooms_count": 1,
+                "square": 56.1
+            },
+            {
+                "title": "3ком. 95,5м2",
+                "rooms_count": 3,
+                "square": 95.5
+            },
+            {
+                "title": "2ком. 70,6м2",
+                "rooms_count": 2,
+                "square": 70.6
+            },
+            {
+                "title": "1ком. 31,7м2",
+                "rooms_count": 1,
+                "square": 31.7
+            },
+            {
+                "title": "1ком. 31,7м2",
+                "rooms_count": 1,
+                "square": 31.7
+            },
+            {
+                "title": "2ком. 70,6м2",
+                "rooms_count": 2,
+                "square": 70.6
+            },
+            {
+                "title": "3ком. 95,5м2",
+                "rooms_count": 3,
+                "square": 95.5
+            },
+            {
+                "title": "1ком. 57,3м2",
+                "rooms_count": 1,
+                "square": 57.3
+            }
+        ],
+        "lux": [],
+        "room": [
+            {
+                "id": "АС-00001601",
+                "name": "Panorama Блок H 4эт 2кв 3комнат 95,5м2",
+                "room_number": 2,
+                "float": 4,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001600",
+                "name": "Panorama Блок H 4эт 1кв 1комнат 56,1м2",
+                "room_number": 1,
+                "float": 4,
+                "reserved": false,
+                "broned": true,
+                "client": "Исмоилов Курбончон Иброгимович"
+            },
+            {
+                "id": "АС-00001603",
+                "name": "Panorama Блок H 4эт 4кв 1комнат 31,7м2",
+                "room_number": 4,
+                "float": 4,
+                "reserved": false,
+                "broned": true,
+                "client": "Исмоилов Курбончон Иброгимович"
+            },
+            {
+                "id": "АС-00001606",
+                "name": "Panorama Блок H 4эт 7кв 3комнат 95,5м2",
+                "room_number": 7,
+                "float": 4,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001608",
+                "name": "Panorama Блок H 5эт 9кв 1комнат 56,1м2",
+                "room_number": 9,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001613",
+                "name": "Panorama Блок H 5эт 14кв 2комнат 70,6м2",
+                "room_number": 14,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001610",
+                "name": "Panorama Блок H 5эт 11кв 2комнат 70,6м2",
+                "room_number": 11,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001617",
+                "name": "Panorama Блок H 6эт 18кв 3комнат 95,5м2",
+                "room_number": 18,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001616",
+                "name": "Panorama Блок H 6эт 17кв 1комнат 56,1м2",
+                "room_number": 17,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001622",
+                "name": "Panorama Блок H 6эт 23кв 3комнат 95,5м2",
+                "room_number": 23,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001621",
+                "name": "Panorama Блок H 6эт 22кв 2комнат 70,6м2",
+                "room_number": 22,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001626",
+                "name": "Panorama Блок H 7эт 27кв 2комнат 70,6м2",
+                "room_number": 27,
+                "float": 7,
+                "reserved": false,
+                "broned": true,
+                "client": "Абдурасулов Хуршед"
+            },
+            {
+                "id": "АС-00001628",
+                "name": "Panorama Блок H 7эт 29кв 1комнат 31,7м2",
+                "room_number": 29,
+                "float": 7,
+                "reserved": false,
+                "broned": true,
+                "client": "Солиева Махбуба"
+            },
+            {
+                "id": "АС-00001625",
+                "name": "Panorama Блок H 7эт 26кв 3комнат 95,5м2",
+                "room_number": 26,
+                "float": 7,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001631",
+                "name": "Panorama Блок H 7эт 32кв 1комнат 57,3м2",
+                "room_number": 32,
+                "float": 7,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001634",
+                "name": "Panorama Блок H 8эт 35кв 2комнат 70,6м2",
+                "room_number": 35,
+                "float": 8,
+                "reserved": false,
+                "broned": true,
+                "client": "Каюмова Мухиба Абдурашидовна"
+            },
+            {
+                "id": "АС-00001636",
+                "name": "Panorama Блок H 8эт 37кв 1комнат 31,7м2",
+                "room_number": 37,
+                "float": 8,
+                "reserved": false,
+                "broned": true,
+                "client": "Расулов Муродчон Вохидович"
+            },
+            {
+                "id": "АС-00001637",
+                "name": "Panorama Блок H 8эт 38кв 2комнат 70,6м2",
+                "room_number": 38,
+                "float": 8,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001635",
+                "name": "Panorama Блок H 8эт 36кв 1комнат 31,7м2",
+                "room_number": 36,
+                "float": 8,
+                "reserved": false,
+                "broned": true,
+                "client": "Исмоилов Содирхуча Соличонович"
+            },
+            {
+                "id": "АС-00001644",
+                "name": "Panorama Блок H 9эт 45кв 1комнат 31,7м2",
+                "room_number": 45,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001641",
+                "name": "Panorama Блок H 9эт 42кв 3комнат 95,5м2",
+                "room_number": 42,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001646",
+                "name": "Panorama Блок H 9эт 47кв 3комнат 95,5м2",
+                "room_number": 47,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001647",
+                "name": "Panorama Блок H 9эт 48кв 1комнат 57,3м2",
+                "room_number": 48,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001651",
+                "name": "Panorama Блок H 10эт 52кв 1комнат 31,7м2",
+                "room_number": 52,
+                "float": 10,
+                "reserved": false,
+                "broned": true,
+                "client": "Умарова Умеда Абдумуминовна"
+            },
+            {
+                "id": "АС-00001653",
+                "name": "Panorama Блок H 10эт 54кв 2комнат 70,6м2",
+                "room_number": 54,
+                "float": 10,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001658",
+                "name": "Panorama Блок H 11эт 59кв 2комнат 70,6м2",
+                "room_number": 59,
+                "float": 11,
+                "reserved": false,
+                "broned": true,
+                "client": "Рахматов Дилшодчон Мухамедович"
+            },
+            {
+                "id": "АС-00001659",
+                "name": "Panorama Блок H 11эт 60кв 1комнат 31,7м2",
+                "room_number": 60,
+                "float": 11,
+                "reserved": false,
+                "broned": true,
+                "client": "Рахматов Дилшодчон Мухамедович"
+            },
+            {
+                "id": "АС-00001663",
+                "name": "Panorama Блок H 11эт 64кв 1комнат 57,3м2",
+                "room_number": 64,
+                "float": 11,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001661",
+                "name": "Panorama Блок H 11эт 62кв 2комнат 70,6м2",
+                "room_number": 62,
+                "float": 11,
+                "reserved": false,
+                "broned": true,
+                "client": "Ахмедова Мутабархон Махмудчоновна"
+            },
+            {
+                "id": "АС-00001666",
+                "name": "Panorama Блок H 12эт 67кв 2комнат 70,6м2",
+                "room_number": 67,
+                "float": 12,
+                "reserved": false,
+                "broned": true,
+                "client": "Улугхочаева Зарнигор Чураевна"
+            },
+            {
+                "id": "АС-00001665",
+                "name": "Panorama Блок H 12эт 66кв 3комнат 95,5м2",
+                "room_number": 66,
+                "float": 12,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001669",
+                "name": "Panorama Блок H 12эт 70кв 2комнат 70,6м2",
+                "room_number": 70,
+                "float": 12,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001668",
+                "name": "Panorama Блок H 12эт 69кв 1комнат 31,7м2",
+                "room_number": 69,
+                "float": 12,
+                "reserved": false,
+                "broned": true,
+                "client": "Умарова Фарзонахон Иномчоновна"
+            },
+            {
+                "id": "АС-00001671",
+                "name": "Panorama Блок H 12эт 72кв 1комнат 57,3м2",
+                "room_number": 72,
+                "float": 12,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001670",
+                "name": "Panorama Блок H 12эт 71кв 3комнат 95,5м2",
+                "room_number": 71,
+                "float": 12,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001673",
+                "name": "Panorama Блок H 13эт 74кв 3комнат 95,5м2",
+                "room_number": 74,
+                "float": 13,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001675",
+                "name": "Panorama Блок H 13эт 76кв 1комнат 31,7м2",
+                "room_number": 76,
+                "float": 13,
+                "reserved": false,
+                "broned": true,
+                "client": "Манонов Бахромчон Сухробчонович"
+            },
+            {
+                "id": "АС-00001674",
+                "name": "Panorama Блок H 13эт 75кв 2комнат 70,6м2",
+                "room_number": 75,
+                "float": 13,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001679",
+                "name": "Panorama Блок H 13эт 80кв 1комнат 57,3м2",
+                "room_number": 80,
+                "float": 13,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001677",
+                "name": "Panorama Блок H 13эт 78кв 2комнат 70,6м2",
+                "room_number": 78,
+                "float": 13,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001683",
+                "name": "Panorama Блок H 14эт 84кв 1комнат 31,7м2",
+                "room_number": 84,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001684",
+                "name": "Panorama Блок H 14эт 85кв 1комнат 31,7м2",
+                "room_number": 85,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001682",
+                "name": "Panorama Блок H 14эт 83кв 2комнат 70,6м2",
+                "room_number": 83,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001685",
+                "name": "Panorama Блок H 14эт 86кв 2комнат 70,6м2",
+                "room_number": 86,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001687",
+                "name": "Panorama Блок H 14эт 88кв 1комнат 57,3м2",
+                "room_number": 88,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001688",
+                "name": "Panorama Блок H 15эт 89кв 1комнат 56,1м2",
+                "room_number": 89,
+                "float": 15,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001693",
+                "name": "Panorama Блок H 15эт 94кв 2комнат 70,6м2",
+                "room_number": 94,
+                "float": 15,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001691",
+                "name": "Panorama Блок H 15эт 92кв 1комнат 31,7м2",
+                "room_number": 92,
+                "float": 15,
+                "reserved": false,
+                "broned": true,
+                "client": "Чураева Шахзодчон Султонюоевич"
+            },
+            {
+                "id": "АС-00001695",
+                "name": "Panorama Блок H 15эт 96кв 1комнат 57,3м2",
+                "room_number": 96,
+                "float": 15,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001698",
+                "name": "Panorama Блок H 16эт 99кв 2комнат 70,6м2",
+                "room_number": 99,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001699",
+                "name": "Panorama Блок H 16эт 100кв 1комнат 31,7м2",
+                "room_number": 100,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001702",
+                "name": "Panorama Блок H 16эт 103кв 3комнат 95,5м2",
+                "room_number": 103,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001704",
+                "name": "Panorama Блок H 17эт 105кв 1комнат 56,1м2",
+                "room_number": 105,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001706",
+                "name": "Panorama Блок H 17эт 107кв 2комнат 70,6м2",
+                "room_number": 107,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001709",
+                "name": "Panorama Блок H 17эт 110кв 2комнат 70,6м2",
+                "room_number": 110,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001710",
+                "name": "Panorama Блок H 17эт 111кв 3комнат 95,5м2",
+                "room_number": 111,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001707",
+                "name": "Panorama Блок H 17эт 108кв 1комнат 31,7м2",
+                "room_number": 108,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001711",
+                "name": "Panorama Блок H 17эт 112кв 1комнат 57,3м2",
+                "room_number": 112,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001712",
+                "name": "Panorama Блок H 18эт 113кв 1комнат 56,1м2",
+                "room_number": 113,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001716",
+                "name": "Panorama Блок H 18эт 117кв 1комнат 31,7м2",
+                "room_number": 117,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001715",
+                "name": "Panorama Блок H 18эт 116кв 1комнат 31,7м2",
+                "room_number": 116,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001720",
+                "name": "Panorama Блок H 19эт 121кв 1комнат 56,1м2",
+                "room_number": 121,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001724",
+                "name": "Panorama Блок H 19эт 125кв 1комнат 31,7м2",
+                "room_number": 125,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001726",
+                "name": "Panorama Блок H 19эт 127кв 3комнат 95,5м2",
+                "room_number": 127,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001725",
+                "name": "Panorama Блок H 19эт 126кв 2комнат 70,6м2",
+                "room_number": 126,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001727",
+                "name": "Panorama Блок H 19эт 128кв 1комнат 57,3м2",
+                "room_number": 128,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001729",
+                "name": "Panorama Блок H 20эт 130кв 3комнат 95,5м2",
+                "room_number": 130,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001732",
+                "name": "Panorama Блок H 20эт 133кв 1комнат 31,7м2",
+                "room_number": 133,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001734",
+                "name": "Panorama Блок H 20эт 135кв 3комнат 95,5м2",
+                "room_number": 135,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001624",
+                "name": "Panorama Блок H 7эт 25кв 1комнат 56,1м2",
+                "room_number": 25,
+                "float": 7,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001689",
+                "name": "Panorama Блок H 15эт 90кв 3комнат 95,5м2",
+                "room_number": 90,
+                "float": 15,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001680",
+                "name": "Panorama Блок H 14эт 81кв 1комнат 56,1м2",
+                "room_number": 81,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001719",
+                "name": "Panorama Блок H 18эт 120кв 1комнат 57,3м2",
+                "room_number": 120,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001650",
+                "name": "Panorama Блок H 10эт 51кв 2комнат 70,6м2",
+                "room_number": 51,
+                "float": 10,
+                "reserved": false,
+                "broned": true,
+                "client": "Абдукодирова Онаой Абдухалиловна"
+            },
+            {
+                "id": "АС-00001619",
+                "name": "Panorama Блок H 6эт 20кв 1комнат 31,7м2",
+                "room_number": 20,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001723",
+                "name": "Panorama Блок H 19эт 124кв 1комнат 31,7м2",
+                "room_number": 124,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001638",
+                "name": "Panorama Блок H 8эт 39кв 3комнат 95,5м2",
+                "room_number": 39,
+                "float": 8,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001730",
+                "name": "Panorama Блок H 20эт 131кв 2комнат 70,6м2",
+                "room_number": 131,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001672",
+                "name": "Panorama Блок H 13эт 73кв 1комнат 56,1м2",
+                "room_number": 73,
+                "float": 13,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001728",
+                "name": "Panorama Блок H 20эт 129кв 1комнат 56,1м2",
+                "room_number": 129,
+                "float": 20,
+                "reserved": true,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001731",
+                "name": "Panorama Блок H 20эт 132кв 1комнат 31,7м2",
+                "room_number": 132,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001708",
+                "name": "Panorama Блок H 17эт 109кв 1комнат 31,7м2",
+                "room_number": 109,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001722",
+                "name": "Panorama Блок H 19эт 123кв 2комнат 70,6м2",
+                "room_number": 123,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001713",
+                "name": "Panorama Блок H 18эт 114кв 3комнат 95,5м2",
+                "room_number": 114,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001607",
+                "name": "Panorama Блок H 4эт 8кв 1комнат 57,3м2",
+                "room_number": 8,
+                "float": 4,
+                "reserved": false,
+                "broned": true,
+                "client": "Исмоилов Курбончон Иброгимович"
+            },
+            {
+                "id": "АС-00001627",
+                "name": "Panorama Блок H 7эт 28кв 1комнат 31,7м2",
+                "room_number": 28,
+                "float": 7,
+                "reserved": false,
+                "broned": true,
+                "client": "Солиева Махбуба"
+            },
+            {
+                "id": "АС-00001678",
+                "name": "Panorama Блок H 13эт 79кв 3комнат 95,5м2",
+                "room_number": 79,
+                "float": 13,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001676",
+                "name": "Panorama Блок H 13эт 77кв 1комнат 31,7м2",
+                "room_number": 77,
+                "float": 13,
+                "reserved": false,
+                "broned": true,
+                "client": "Манонов Абдуманнон Сухробович"
+            },
+            {
+                "id": "АС-00001611",
+                "name": "Panorama Блок H 5эт 12кв 1комнат 31,7м2",
+                "room_number": 12,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001717",
+                "name": "Panorama Блок H 18эт 118кв 2комнат 70,6м2",
+                "room_number": 118,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001681",
+                "name": "Panorama Блок H 14эт 82кв 3комнат 95,5м2",
+                "room_number": 82,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001605",
+                "name": "Panorama Блок H 4эт 6кв 2комнат 70,6м2",
+                "room_number": 6,
+                "float": 4,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001657",
+                "name": "Panorama Блок H 11эт 58кв 3комнат 95,5м2",
+                "room_number": 58,
+                "float": 11,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001640",
+                "name": "Panorama Блок H 9эт 41кв 1комнат 56,1м2",
+                "room_number": 41,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001604",
+                "name": "Panorama Блок H 4эт 5кв 1комнат 31,7м2",
+                "room_number": 5,
+                "float": 4,
+                "reserved": false,
+                "broned": true,
+                "client": "Дусматов Абдурахмон Манонович"
+            },
+            {
+                "id": "АС-00001633",
+                "name": "Panorama Блок H 8эт 34кв 3комнат 95,5м2",
+                "room_number": 34,
+                "float": 8,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001667",
+                "name": "Panorama Блок H 12эт 68кв 1комнат 31,7м2",
+                "room_number": 68,
+                "float": 12,
+                "reserved": false,
+                "broned": true,
+                "client": "Умаров Икболчон Иномчонович"
+            },
+            {
+                "id": "АС-00001721",
+                "name": "Panorama Блок H 19эт 122кв 3комнат 95,5м2",
+                "room_number": 122,
+                "float": 19,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001630",
+                "name": "Panorama Блок H 7эт 31кв 3комнат 95,5м2",
+                "room_number": 31,
+                "float": 7,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001645",
+                "name": "Panorama Блок H 9эт 46кв 2комнат 70,6м2",
+                "room_number": 46,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001705",
+                "name": "Panorama Блок H 17эт 106кв 3комнат 95,5м2",
+                "room_number": 106,
+                "float": 17,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001714",
+                "name": "Panorama Блок H 18эт 115кв 2комнат 70,6м2",
+                "room_number": 115,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001612",
+                "name": "Panorama Блок H 5эт 13кв 1комнат 31,7м2",
+                "room_number": 13,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001639",
+                "name": "Panorama Блок H 8эт 40кв 1комнат 57,3м2",
+                "room_number": 40,
+                "float": 8,
+                "reserved": false,
+                "broned": true,
+                "client": "Баротов Рашидчон Шарифович"
+            },
+            {
+                "id": "АС-00001654",
+                "name": "Panorama Блок H 10эт 55кв 3комнат 95,5м2",
+                "room_number": 55,
+                "float": 10,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001701",
+                "name": "Panorama Блок H 16эт 102кв 2комнат 70,6м2",
+                "room_number": 102,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001700",
+                "name": "Panorama Блок H 16эт 101кв 1комнат 31,7м2",
+                "room_number": 101,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001660",
+                "name": "Panorama Блок H 11эт 61кв 1комнат 31,7м2",
+                "room_number": 61,
+                "float": 11,
+                "reserved": false,
+                "broned": true,
+                "client": "Рахматов Дилшодчон Мухамедович"
+            },
+            {
+                "id": "АС-00001655",
+                "name": "Panorama Блок H 10эт 56кв 1комнат 57,3м2",
+                "room_number": 56,
+                "float": 10,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001733",
+                "name": "Panorama Блок H 20эт 134кв 2комнат 70,6м2",
+                "room_number": 134,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001609",
+                "name": "Panorama Блок H 5эт 10кв 3комнат 95,5м2",
+                "room_number": 10,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001692",
+                "name": "Panorama Блок H 15эт 93кв 1комнат 31,7м2",
+                "room_number": 93,
+                "float": 15,
+                "reserved": false,
+                "broned": true,
+                "client": "Чураева Шахзодчон Султонюоевич"
+            },
+            {
+                "id": "АС-00001735",
+                "name": "Panorama Блок H 20эт 136кв 1комнат 57,3м2",
+                "room_number": 136,
+                "float": 20,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001690",
+                "name": "Panorama Блок H 15эт 91кв 2комнат 70,6м2",
+                "room_number": 91,
+                "float": 15,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001632",
+                "name": "Panorama Блок H 8эт 33кв 1комнат 56,1м2",
+                "room_number": 33,
+                "float": 8,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001623",
+                "name": "Panorama Блок H 6эт 24кв 1комнат 57,3м2",
+                "room_number": 24,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001652",
+                "name": "Panorama Блок H 10эт 53кв 1комнат 31,7м2",
+                "room_number": 53,
+                "float": 10,
+                "reserved": false,
+                "broned": true,
+                "client": "Умарова Умеда Абдумуминовна"
+            },
+            {
+                "id": "АС-00001618",
+                "name": "Panorama Блок H 6эт 19кв 2комнат 70,6м2",
+                "room_number": 19,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001662",
+                "name": "Panorama Блок H 11эт 63кв 3комнат 95,5м2",
+                "room_number": 63,
+                "float": 11,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001703",
+                "name": "Panorama Блок H 16эт 104кв 1комнат 57,3м2",
+                "room_number": 104,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001629",
+                "name": "Panorama Блок H 7эт 30кв 2комнат 70,6м2",
+                "room_number": 30,
+                "float": 7,
+                "reserved": false,
+                "broned": true,
+                "client": "Салахидинова Мухтарам"
+            },
+            {
+                "id": "АС-00001696",
+                "name": "Panorama Блок H 16эт 97кв 1комнат 56,1м2",
+                "room_number": 97,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001664",
+                "name": "Panorama Блок H 12эт 65кв 1комнат 56,1м2",
+                "room_number": 65,
+                "float": 12,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001648",
+                "name": "Panorama Блок H 10эт 49кв 1комнат 56,1м2",
+                "room_number": 49,
+                "float": 10,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001620",
+                "name": "Panorama Блок H 6эт 21кв 1комнат 31,7м2",
+                "room_number": 21,
+                "float": 6,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001649",
+                "name": "Panorama Блок H 10эт 50кв 3комнат 95,5м2",
+                "room_number": 50,
+                "float": 10,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001694",
+                "name": "Panorama Блок H 15эт 95кв 3комнат 95,5м2",
+                "room_number": 95,
+                "float": 15,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001718",
+                "name": "Panorama Блок H 18эт 119кв 3комнат 95,5м2",
+                "room_number": 119,
+                "float": 18,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001697",
+                "name": "Panorama Блок H 16эт 98кв 3комнат 95,5м2",
+                "room_number": 98,
+                "float": 16,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001642",
+                "name": "Panorama Блок H 9эт 43кв 2комнат 70,6м2",
+                "room_number": 43,
+                "float": 9,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001602",
+                "name": "Panorama Блок H 4эт 3кв 2комнат 70,6м2",
+                "room_number": 3,
+                "float": 4,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001686",
+                "name": "Panorama Блок H 14эт 87кв 3комнат 95,5м2",
+                "room_number": 87,
+                "float": 14,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001643",
+                "name": "Panorama Блок H 9эт 44кв 1комнат 31,7м2",
+                "room_number": 44,
+                "float": 9,
+                "reserved": false,
+                "broned": true,
+                "client": "Бобочонов Хуршедчон Аминчонович"
+            },
+            {
+                "id": "АС-00001614",
+                "name": "Panorama Блок H 5эт 15кв 3комнат 95,5м2",
+                "room_number": 15,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001615",
+                "name": "Panorama Блок H 5эт 16кв 1комнат 57,3м2",
+                "room_number": 16,
+                "float": 5,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            },
+            {
+                "id": "АС-00001656",
+                "name": "Panorama Блок H 11эт 57кв 1комнат 56,1м2",
+                "room_number": 57,
+                "float": 11,
+                "reserved": false,
+                "broned": false,
+                "client": null
+            }
+        ],
+        "store": [],
+        "underground": []
+    }
+}
